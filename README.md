@@ -5,3 +5,5 @@
 Παίξε: https://konbot.github.io/sfougaras/
 
 Άδειες τρίτων: licenses.txt
+
+Δημιουργός: Konstantinos Skopas
