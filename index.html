@@ -14,11 +14,11 @@
 <meta property="og:image" content="https://konbot.github.io/sfougaras/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23062033'/%3E%3Cpath d='M11 6h10l2 17a3 3 0 0 1-3 3h-8a3 3 0 0 1-3-3z' fill='%23f1ecdf'/%3E%3Ccircle cx='16' cy='10.500' r='2' fill='%23062033'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-DSCFl9i7.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CbGYK5GM.css">
+  <script type="module" crossorigin src="./assets/index-DznKJtI8.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C7zSSdld.css">
 </head>
 <body>
-<canvas id="sea" aria-label="Η θάλασσα, το καΐκι και ο δύτης"></canvas>
+<canvas id="sea" data-aria="aria.sea"></canvas>
 <div id="faint" aria-hidden="true"></div>
 <div id="murk" aria-hidden="true"></div><div id="shine" aria-hidden="true"></div>
 <div id="fade" aria-hidden="true"></div>
@@ -27,9 +27,9 @@
 
 <header id="hud" hidden>
   <div id="depth"><span><b>0</b> <i>m</i></span><small></small></div>
-  <div id="air"><label id="airLabel">Ανάσα</label><div class="bar"><i></i></div></div>
-  <div id="net" aria-label="Απόχη"></div>
-  <button id="menu" class="round" aria-label="Ρυθμίσεις"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"/></svg></button>
+  <div id="air"><label id="airLabel"></label><div class="bar"><i></i></div></div>
+  <div id="net" data-aria="aria.net"></div>
+  <button id="menu" class="round" data-aria="settings.title"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"/></svg></button>
 </header>
 
 <div id="say" aria-live="polite"><p id="line"></p><p id="note"></p><p id="keys"></p></div>
@@ -45,13 +45,20 @@
 
 <section class="veil" id="intro">
   <div class="card title">
-    <p class="era" id="era">Κάλυμνος, 1854</p>
+    <div>
+    <p class="era" id="era"></p>
     <h1>Σφουγγαράς</h1>
+    <p id="about" data-t="title.about"></p>
     <p id="pitch"></p>
+    <div class="ways"><button class="main" id="start" disabled><span id="startText" data-t="title.loading"></span><i id="load"></i></button>
+    <button class="main plain" id="story" data-t="title.learn" hidden></button>
+    <button class="main plain" id="suit" data-t="title.to86" hidden></button></div>
+    </div>
+    <div class="rules">
+    <h2 data-t="title.rules"></h2>
+    <p data-t="title.goal"></p>
     <dl id="how"></dl>
-    <button class="main" id="start" disabled><span id="startText">Ετοιμάζεται η θάλασσα</span><i id="load"></i></button>
-    <button class="main plain" id="story" hidden>Η ιστορία του παππού</button>
-    <button class="main plain" id="suit" hidden>Σκάφανδρο, 1886</button>
+    </div>
   </div>
   <button class="main plain corner" data-full hidden></button>
 </section>
@@ -63,7 +70,7 @@
 
 <section class="veil low" id="sites" hidden>
   <div class="card wide">
-    <h2 id="sitesTitle">Πού πάμε;</h2>
+    <h2 id="sitesTitle"></h2>
     <p id="sitesText"></p>
     <div id="siteList"></div>
   </div>
@@ -78,11 +85,11 @@
   </div>
 </section>
 
-<button id="smoke" class="pad" hidden><span>Ρούφα</span><kbd>Space</kbd></button>
+<button id="smoke" class="pad" hidden><span data-t="act.smoke"></span><kbd>Space</kbd></button>
 
 <section class="veil low" id="end" hidden>
   <div class="card split">
-    <div><p class="line" id="endLine"></p><h2 id="endTitle"></h2><p id="endText"></p></div>
+    <div><h2 id="endTitle"></h2><p id="endText"></p></div>
     <div><ul id="catch" class="sums"></ul>
     <div class="pair"><button class="main" id="again"></button><button class="main plain" id="move"></button></div></div>
   </div>
@@ -90,32 +97,30 @@
 
 <section class="veil" id="final" hidden>
   <div class="card">
-    <p class="line" id="finalLine"></p>
     <h2 id="finalTitle"></h2>
     <p id="finalText"></p>
     <ul id="finalList" class="sums"></ul>
-    <button class="main" id="next" hidden>Ο γιος, 1886</button>
-    <button class="main" id="anew">Νέο καλοκαίρι</button>
+    <button class="main" id="next" data-t="final.next" hidden></button>
+    <button class="main" id="anew"></button>
   </div>
 </section>
 
 <section class="veil" id="settings" hidden>
   <div class="card">
-    <h2>Ρυθμίσεις</h2>
-    <div class="row"><span>Οθόνη</span><button data-full hidden></button></div>
-    <label class="row">Ήχος <input type="range" id="sound" min="0" max="1" step="0.05"></label>
-    <label class="row">Γραφικά <select id="quality"><option value="auto">Αυτόματα</option><option value="high">Υψηλά</option><option value="medium">Μεσαία</option><option value="low">Χαμηλά</option></select></label>
-    <label class="row">Εξήγηση στην κοινή <input type="checkbox" id="dialect"></label>
-    <label class="row">Το σκάφος από ψηλά <input type="checkbox" id="aloft"></label>
-    <label class="row stack">Κωδικός μεταφοράς <span><input type="text" id="code" spellcheck="false" autocomplete="off"><button id="useCode">Φόρτωσε</button></span></label>
-    <small id="codeNote">Για να συνεχίσεις σε άλλη συσκευή.</small>
-    <label class="row">Από την αρχή <button id="restart">Νέο καλοκαίρι</button></label>
-    <button class="main" id="close">Συνέχεια</button>
+    <h2 data-t="settings.title"></h2>
+    <div class="row"><span data-t="settings.screen"></span><button data-full hidden></button></div>
+    <label class="row"><span data-t="settings.sound"></span> <input type="range" id="sound" min="0" max="1" step="0.05"></label>
+    <label class="row"><span data-t="settings.graphics"></span> <select id="quality"><option value="auto" data-t="settings.auto"></option><option value="high" data-t="settings.high"></option><option value="medium" data-t="settings.medium"></option><option value="low" data-t="settings.low"></option></select></label>
+    <label class="row"><span data-t="settings.aloft"></span> <input type="checkbox" id="aloft"></label>
+    <label class="row stack"><span data-t="settings.code"></span> <span><input type="text" id="code" spellcheck="false" autocomplete="off"><button id="useCode" data-t="settings.load"></button></span></label>
+    <small id="codeNote" data-t="settings.codeNote"></small>
+    <label class="row"><span data-t="settings.restart"></span> <button id="restart" data-t="settings.fresh"></button></label>
+    <button class="main" id="close" data-t="settings.close"></button>
     <small id="tech"></small>
   </div>
 </section>
 
 <section id="voyage" class="veil" hidden aria-live="polite"><p id="voyageText"></p><span id="voyageNote"></span></section>
-<section id="turn" aria-live="polite"><div><svg viewBox="0 0 64 64" width="72" height="72" aria-hidden="true"><rect x="21" y="8" width="22" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M12 44a24 24 0 0 0 34 10M46 54l-9-1M46 54l-1-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><p>Γύρισε το κινητό στο πλάι</p></div></section>
+<section id="turn" aria-live="polite"><div><svg viewBox="0 0 64 64" width="72" height="72" aria-hidden="true"><rect x="21" y="8" width="22" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M12 44a24 24 0 0 0 34 10M46 54l-9-1M46 54l-1-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><p data-t="aria.turn"></p></div></section>
 </body>
 </html>
