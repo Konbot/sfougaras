@@ -8,6 +8,16 @@
 Ακρωτήρι και ξέρες: https://www.flickr.com/photos/38226774@N00/7138204209
 Βράχια: https://www.flickr.com/photos/38226774@N00/6992114202
 
+== Ηχογραφήσεις ==
+Κομμένες, φιλτραρισμένες και ενωμένες σε βρόχους για το παιχνίδι.
+Ανάσες, βήχας, πόνος, φυσαλίδες, παφλασμός, γλάροι, τρίξιμο σκάφους, τρόμπα, κινητήρας: Nicholas A. Judy, The Designer's Choice. CC0 1.0. https://archive.org/details/designers-choice-complete
+Καρδιά: Human heart rate. CC0 1.0. https://commons.wikimedia.org/wiki/File:Human_heart_rate.flac
+Κύμα, Αγία Ρουμέλη, Κρήτη: radio aporee. Public Domain Mark. https://archive.org/details/aporee_15162_17688
+Αέρας, Τράχηλος, Κρήτη: alas23/sala, radio aporee. Public Domain Mark. https://archive.org/details/aporee_44454_50543
+Πανί στον αέρα, Χανιά, Κρήτη: maciej janasik, radio aporee. Public Domain Mark. https://archive.org/details/aporee_38243_43735
+Νερό σε δεμένα σκάφη, Κασσίς: radio aporee. Public Domain Mark. https://archive.org/details/aporee_22805_26465
+Κουπιά, Thorpeness: David Pitt, radio aporee. Public Domain Mark. https://archive.org/details/aporee_66988_77511
+
 == three.js (MIT) ==
 The MIT License
 

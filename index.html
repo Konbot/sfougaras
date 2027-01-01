@@ -6,16 +6,16 @@
   <title>Σφουγγαράς</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#062033">
-<meta name="description" content="Κάλυμνος, 1854, 1886 και 1928. Μια πέτρα, μια στολή, μια μάσκα και ένα χρέος.">
+<meta name="description" content="Κάλυμνος, 1854 έως 1970. Μια πέτρα, μια στολή, ένας σωλήνας και ένα χρέος.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Σφουγγαράς">
-<meta property="og:description" content="Κάλυμνος, 1854, 1886 και 1928. Μια πέτρα, μια στολή, μια μάσκα και ένα χρέος.">
+<meta property="og:description" content="Κάλυμνος, 1854 έως 1970. Μια πέτρα, μια στολή, ένας σωλήνας και ένα χρέος.">
 <meta property="og:url" content="https://konbot.github.io/sfougaras/">
 <meta property="og:image" content="https://konbot.github.io/sfougaras/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23062033'/%3E%3Cpath d='M11 6h10l2 17a3 3 0 0 1-3 3h-8a3 3 0 0 1-3-3z' fill='%23f1ecdf'/%3E%3Ccircle cx='16' cy='10.500' r='2' fill='%23062033'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-_4tdjSjJ.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BJXFUuNX.css">
+  <script type="module" crossorigin src="./assets/index-29ZPmgC1.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CzOSr-Rq.css">
 </head>
 <body>
 <canvas id="sea" data-aria="aria.sea"></canvas>
@@ -57,6 +57,7 @@
       <li><button class="stage" id="start" disabled><i data-t="stages.skandalopetra.0"></i><b data-t="stages.skandalopetra.1"></b><span id="startNote"></span></button><button class="again" id="startAgain" data-t="stages.again" hidden></button></li>
       <li><button class="stage" id="suit" disabled><i data-t="stages.scaphandro.0"></i><b data-t="stages.scaphandro.1"></b><span id="suitNote"></span></button><button class="again" id="suitAgain" data-t="stages.again" hidden></button></li>
       <li><button class="stage" id="hose" disabled><i data-t="stages.fernez.0"></i><b data-t="stages.fernez.1"></b><span id="hoseNote"></span></button><button class="again" id="hoseAgain" data-t="stages.again" hidden></button></li>
+      <li><button class="stage" id="free" disabled><i data-t="stages.nargiles.0"></i><b data-t="stages.nargiles.1"></b><span id="freeNote"></span></button><button class="again" id="freeAgain" data-t="stages.again" hidden></button></li>
     </ol>
     <p id="loading"><span id="startText" data-t="title.loading"></span><i id="load"></i></p>
     </div>
@@ -117,6 +118,7 @@
     <h2 data-t="settings.title"></h2>
     <div class="row"><span data-t="settings.screen"></span><button data-full hidden></button></div>
     <label class="row"><span data-t="settings.sound"></span> <input type="range" id="sound" min="0" max="1" step="0.05"></label>
+    <label class="row" id="musicRow"><span data-t="settings.music"></span> <input type="range" id="music" min="0" max="1" step="0.05"></label>
     <label class="row"><span data-t="settings.graphics"></span> <select id="quality"><option value="auto" data-t="settings.auto"></option><option value="high" data-t="settings.high"></option><option value="medium" data-t="settings.medium"></option><option value="low" data-t="settings.low"></option></select></label>
     <label class="row"><span data-t="settings.aloft"></span> <input type="checkbox" id="aloft"></label>
     <label class="row stack"><span data-t="settings.code"></span> <span><input type="text" id="code" spellcheck="false" autocomplete="off"><button id="useCode" data-t="settings.load"></button></span></label>
